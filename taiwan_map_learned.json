@@ -9,33 +9,35 @@
       "廣達 2382",
       "技嘉 2376",
       "技王 2376",
+      "散熱族群",
       "日月光投控 3711",
       "欣興 3037",
       "緯創 3231",
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "輝達概念股與AI伺服器供應鏈連動",
+    "reason": "輝達為AI晶片龍頭，連動台積電晶圓代工及AI伺服器代工與零組件供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 76,
+    "seen_count": 77,
     "status": "candidate",
-    "last_seen": "2026-11-30"
+    "last_seen": "2026-12-01"
   },
   "TSM": {
     "stocks": [
       "中砂 1560",
       "創意 3443",
       "台積電 2330",
+      "家登 3680",
       "日月光投控 3711",
       "精材 3374",
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "台積電ADR上漲連動台股權值王台積電表現",
+    "reason": "台積電ADR強漲，直接連動台積電現貨及相關半導體設備與矽智財供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 70,
+    "seen_count": 71,
     "status": "candidate",
-    "last_seen": "2026-11-30"
+    "last_seen": "2026-12-01"
   },
   "MU": {
     "stocks": [
@@ -46,11 +48,11 @@
       "群聯 8299",
       "華邦電 2344"
     ],
-    "reason": "美光記憶體大漲連動台股記憶體族群",
+    "reason": "美光記憶體強漲，連動台股記憶體製造、模組與控制晶片廠",
     "first_seen": "2026-08-05",
-    "seen_count": 58,
+    "seen_count": 59,
     "status": "candidate",
-    "last_seen": "2026-11-30"
+    "last_seen": "2026-12-01"
   },
   "AAPL": {
     "stocks": [
@@ -71,11 +73,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果供應鏈相關代工與晶片廠連動",
+    "reason": "蘋果供應鏈涵蓋代工、晶片、鏡頭與PCB等核心台廠",
     "first_seen": "2026-08-05",
-    "seen_count": 61,
+    "seen_count": 62,
     "status": "candidate",
-    "last_seen": "2026-11-30"
+    "last_seen": "2026-12-01"
   },
   "ANET": {
     "stocks": [
@@ -98,11 +100,11 @@
       "緯創 3231",
       "華星光 4979"
     ],
-    "reason": "晶圓代工供應商",
+    "reason": "博通為網通晶片與ASIC大廠，連動封測與網通設備供應鏈",
     "first_seen": "2026-08-07",
-    "seen_count": 18,
+    "seen_count": 19,
     "status": "candidate",
-    "last_seen": "2026-11-11"
+    "last_seen": "2026-12-01"
   },
   "AMD": {
     "stocks": [
@@ -166,11 +168,11 @@
       "裕日車 2227",
       "貿聯-KY 3665"
     ],
-    "reason": "特斯拉概念股與電動車供應鏈連動",
+    "reason": "特斯拉股價強漲，連動車用線束、充電樁及電動車零組件供應鏈",
     "first_seen": "2026-08-12",
-    "seen_count": 40,
+    "seen_count": 41,
     "status": "candidate",
-    "last_seen": "2026-11-30"
+    "last_seen": "2026-12-01"
   },
   "SMCI": {
     "stocks": [
