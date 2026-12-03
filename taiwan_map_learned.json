@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA 為全球 AI 晶片龍頭，牽動台積電代工及台灣 AI 伺服器代工供應鏈",
+    "reason": "輝達概念股連動台股AI伺服器供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 78,
+    "seen_count": 79,
     "status": "candidate",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
   },
   "TSM": {
     "stocks": [
@@ -33,11 +33,11 @@
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "台積電 ADR 與台股本股高度連動",
+    "reason": "台積電ADR強勢連動台股權值王台積電表現",
     "first_seen": "2026-08-05",
-    "seen_count": 72,
+    "seen_count": 73,
     "status": "candidate",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
   },
   "MU": {
     "stocks": [
@@ -48,11 +48,11 @@
       "群聯 8299",
       "華邦電 2344"
     ],
-    "reason": "美光為記憶體大廠，連動台灣記憶體晶片與模組廠",
+    "reason": "美光強漲帶動台股記憶體族群表現",
     "first_seen": "2026-08-05",
-    "seen_count": 60,
+    "seen_count": 61,
     "status": "candidate",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
   },
   "AAPL": {
     "stocks": [
@@ -223,11 +223,11 @@
       "帆宣 6196",
       "艾斯摩爾相關台股供應鏈"
     ],
-    "reason": "ASML股價下跌，影響台灣半導體設備及備品供應鏈。",
+    "reason": "艾司摩爾股價上漲帶動台股設備與代工廠供應鏈",
     "first_seen": "2026-08-17",
-    "seen_count": 4,
+    "seen_count": 5,
     "status": "candidate",
-    "last_seen": "2026-11-23"
+    "last_seen": "2026-12-04"
   },
   "AMKR": {
     "stocks": [
