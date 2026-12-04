@@ -16,9 +16,9 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "輝達概念股連動台股AI伺服器供應鏈",
+    "reason": "輝達為台灣AI晶片主要供應鏈與代工夥伴",
     "first_seen": "2026-08-05",
-    "seen_count": 79,
+    "seen_count": 80,
     "status": "candidate",
     "last_seen": "2026-12-04"
   },
@@ -33,9 +33,9 @@
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "台積電ADR強勢連動台股權值王台積電表現",
+    "reason": "台積電ADR與台灣晶圓代工本體高度連動",
     "first_seen": "2026-08-05",
-    "seen_count": 73,
+    "seen_count": 74,
     "status": "candidate",
     "last_seen": "2026-12-04"
   },
@@ -48,9 +48,9 @@
       "群聯 8299",
       "華邦電 2344"
     ],
-    "reason": "美光強漲帶動台股記憶體族群表現",
+    "reason": "美光記憶體報價與需求牽動台灣記憶體族群",
     "first_seen": "2026-08-05",
-    "seen_count": 61,
+    "seen_count": 62,
     "status": "candidate",
     "last_seen": "2026-12-04"
   },
@@ -73,11 +73,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果為消費電子巨頭，牽動台灣蘋概股供應鏈",
+    "reason": "蘋果為台廠主要組裝與零組件供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 63,
+    "seen_count": 64,
     "status": "candidate",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
   },
   "ANET": {
     "stocks": [
@@ -100,11 +100,11 @@
       "緯創 3231",
       "華星光 4979"
     ],
-    "reason": "博通為網通晶片與ASIC大廠，連動封測與網通設備供應鏈",
+    "reason": "博通為網通與AI晶片設計大廠，依賴台積電與封測鏈",
     "first_seen": "2026-08-07",
-    "seen_count": 19,
+    "seen_count": 20,
     "status": "candidate",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-04"
   },
   "AMD": {
     "stocks": [
@@ -123,11 +123,11 @@
       "華碩 2357",
       "鴻海 2317"
     ],
-    "reason": "AMD 為高效能運算與處理器大廠，其供應鏈涵蓋台積電及載板與伺服器廠",
+    "reason": "超微為台積電先進製程與台灣AI伺服器供應鏈重要客戶",
     "first_seen": "2026-08-07",
-    "seen_count": 19,
+    "seen_count": 20,
     "status": "candidate",
-    "last_seen": "2026-11-14"
+    "last_seen": "2026-12-04"
   },
   "AMAT": {
     "stocks": [
@@ -168,11 +168,11 @@
       "裕日車 2227",
       "貿聯-KY 3665"
     ],
-    "reason": "特斯拉為電動車龍頭，牽動台灣車用零組件供應鏈",
+    "reason": "特斯拉電動車供應鏈涵蓋台灣線束與零組件廠",
     "first_seen": "2026-08-12",
-    "seen_count": 42,
+    "seen_count": 43,
     "status": "candidate",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
   },
   "SMCI": {
     "stocks": [
