@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "輝達為台灣AI晶片主要供應鏈與代工夥伴",
+    "reason": "NVIDIA為主要AI晶片設計大廠，連動台灣晶圓代工與AI伺服器供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 80,
+    "seen_count": 81,
     "status": "candidate",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-05"
   },
   "TSM": {
     "stocks": [
@@ -33,11 +33,11 @@
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "台積電ADR與台灣晶圓代工本體高度連動",
+    "reason": "台積電ADR股價表現直接連動台股權值王台積電表現",
     "first_seen": "2026-08-05",
-    "seen_count": 74,
+    "seen_count": 75,
     "status": "candidate",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-05"
   },
   "MU": {
     "stocks": [
@@ -73,11 +73,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果為台廠主要組裝與零組件供應鏈",
+    "reason": "Apple為全球消費電子龍頭，連動台灣代工與光學零組件供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 64,
+    "seen_count": 65,
     "status": "candidate",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-05"
   },
   "ANET": {
     "stocks": [
@@ -168,11 +168,11 @@
       "裕日車 2227",
       "貿聯-KY 3665"
     ],
-    "reason": "特斯拉電動車供應鏈涵蓋台灣線束與零組件廠",
+    "reason": "Tesla為電動車領導廠商，牽動台灣車用零組件與電能供應鏈",
     "first_seen": "2026-08-12",
-    "seen_count": 43,
+    "seen_count": 44,
     "status": "candidate",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-05"
   },
   "SMCI": {
     "stocks": [
