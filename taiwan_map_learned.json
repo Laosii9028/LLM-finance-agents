@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA為主要AI晶片設計大廠，連動台灣晶圓代工與AI伺服器供應鏈",
+    "reason": "輝達股價重挫，牽動台灣AI伺服器代工供應鏈連動走弱。",
     "first_seen": "2026-08-05",
-    "seen_count": 81,
+    "seen_count": 82,
     "status": "candidate",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-07"
   },
   "TSM": {
     "stocks": [
@@ -33,11 +33,11 @@
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "台積電ADR股價表現直接連動台股權值王台積電表現",
+    "reason": "台積電ADR股價下跌，直接連動台股權值王台積電走勢。",
     "first_seen": "2026-08-05",
-    "seen_count": 75,
+    "seen_count": 76,
     "status": "candidate",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-07"
   },
   "MU": {
     "stocks": [
@@ -73,11 +73,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "Apple為全球消費電子龍頭，連動台灣代工與光學零組件供應鏈",
+    "reason": "蘋果概念股為台股重要指標，連動相關蘋概供應鏈。",
     "first_seen": "2026-08-05",
-    "seen_count": 65,
+    "seen_count": 66,
     "status": "candidate",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-07"
   },
   "ANET": {
     "stocks": [
@@ -168,11 +168,11 @@
       "裕日車 2227",
       "貿聯-KY 3665"
     ],
-    "reason": "Tesla為電動車領導廠商，牽動台灣車用零組件與電能供應鏈",
+    "reason": "特斯拉股價下跌，影響台灣電動車概念股與供應鏈表現。",
     "first_seen": "2026-08-12",
-    "seen_count": 44,
+    "seen_count": 45,
     "status": "candidate",
-    "last_seen": "2026-12-05"
+    "last_seen": "2026-12-07"
   },
   "SMCI": {
     "stocks": [
