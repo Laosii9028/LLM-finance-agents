@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA為主要AI晶片設計大廠，連動台積電晶圆代工與台灣主要AI伺服器代工鏈",
+    "reason": "NVIDIA為全球AI晶片龍頭，其股價下跌直接牽動台灣晶圓代工與AI伺服器供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 85,
+    "seen_count": 86,
     "status": "candidate",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "TSM": {
     "stocks": [
@@ -33,11 +33,11 @@
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "TSM為台積電美國存託憑證，直接對應台積電個股表現",
+    "reason": "TSM為台積電ADR，其股價漲跌直接連動台股台積電現貨表現",
     "first_seen": "2026-08-05",
-    "seen_count": 79,
+    "seen_count": 80,
     "status": "candidate",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "MU": {
     "stocks": [
@@ -73,11 +73,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果為主要消費電子品牌，連動台灣蘋概股供應鏈",
+    "reason": "Apple為全球消費電子巨頭，其股價下跌影響台灣蘋概股供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 69,
+    "seen_count": 70,
     "status": "candidate",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-11"
   },
   "ANET": {
     "stocks": [
