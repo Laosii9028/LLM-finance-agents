@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA為全球AI晶片龍頭，其股價下跌直接牽動台灣晶圓代工與AI伺服器供應鏈",
+    "reason": "NVIDIA為AI晶片設計龍頭，連動台積電晶圓代工及鴻海、廣達等AI伺服器代工供應鏈。",
     "first_seen": "2026-08-05",
-    "seen_count": 86,
+    "seen_count": 87,
     "status": "candidate",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "TSM": {
     "stocks": [
@@ -33,11 +33,11 @@
       "精測 6510",
       "聯電 2303"
     ],
-    "reason": "TSM為台積電ADR，其股價漲跌直接連動台股台積電現貨表現",
+    "reason": "TSM為台積電ADR，直接連動台股台積電現貨股價表現。",
     "first_seen": "2026-08-05",
-    "seen_count": 80,
+    "seen_count": 81,
     "status": "candidate",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "MU": {
     "stocks": [
@@ -48,11 +48,11 @@
       "群聯 8299",
       "華邦電 2344"
     ],
-    "reason": "美光強漲帶動記憶體族群，連動台灣DRAM製造廠",
+    "reason": "Micron為記憶體大廠，其股價強漲連動台股記憶體族群。",
     "first_seen": "2026-08-05",
-    "seen_count": 64,
+    "seen_count": 65,
     "status": "candidate",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-12"
   },
   "AAPL": {
     "stocks": [
@@ -73,11 +73,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "Apple為全球消費電子巨頭，其股價下跌影響台灣蘋概股供應鏈",
+    "reason": "Apple為消費電子龍頭，連動鴻海、台積電、大立光等主要蘋概股。",
     "first_seen": "2026-08-05",
-    "seen_count": 70,
+    "seen_count": 71,
     "status": "candidate",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "ANET": {
     "stocks": [
@@ -168,11 +168,11 @@
       "裕日車 2227",
       "貿聯-KY 3665"
     ],
-    "reason": "Tesla為電動車領導廠商，連動台灣車用零組件與電能供應鏈。",
+    "reason": "Tesla為電動車龍頭，連動台灣車用零組件與線束供應鏈。",
     "first_seen": "2026-08-12",
-    "seen_count": 47,
+    "seen_count": 48,
     "status": "candidate",
-    "last_seen": "2026-12-09"
+    "last_seen": "2026-12-12"
   },
   "SMCI": {
     "stocks": [
@@ -223,11 +223,11 @@
       "帆宣 6196",
       "艾斯摩爾相關台股供應鏈"
     ],
-    "reason": "艾司摩爾股價上漲帶動台股設備與代工廠供應鏈",
+    "reason": "ASML為半導體微影設備大廠，連動台灣相關設備及零件供應鏈。",
     "first_seen": "2026-08-17",
-    "seen_count": 5,
+    "seen_count": 6,
     "status": "candidate",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-12"
   },
   "AMKR": {
     "stocks": [
