@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA 為AI晶片設計龍頭，連動台積電代工及台灣主要AI伺服器代工廠",
+    "reason": "輝達為AI晶片設計龍頭，連動台積電代工與伺服器代工供應鏈。",
     "first_seen": "2026-08-05",
-    "seen_count": 90,
+    "seen_count": 91,
     "status": "candidate",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "TSM": {
     "stocks": [
@@ -31,13 +31,14 @@
       "日月光投控 3711",
       "精材 3374",
       "精測 6510",
+      "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "TSM ADR 直接對應台積電台灣股票之價格與走勢",
+    "reason": "台積電ADR直接對應台灣晶圓代工龍頭台積電及相關半導體生態系。",
     "first_seen": "2026-08-05",
-    "seen_count": 85,
+    "seen_count": 86,
     "status": "candidate",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "MU": {
     "stocks": [
@@ -74,11 +75,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "Apple 為主要消費電子品牌，連動台灣代工、鏡頭及晶片供應鏈",
+    "reason": "蘋果為消費電子巨頭，連動其組裝、晶片代工與光學鏡頭供應鏈。",
     "first_seen": "2026-08-05",
-    "seen_count": 74,
+    "seen_count": 75,
     "status": "candidate",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "ANET": {
     "stocks": [
@@ -124,11 +125,11 @@
       "華碩 2357",
       "鴻海 2317"
     ],
-    "reason": "超微為台積電先進製程與台灣AI伺服器供應鏈重要客戶",
+    "reason": "超微為處理器大廠，其先進製程與高速傳輸晶片高度依賴台積電與相關IC設計夥伴。",
     "first_seen": "2026-08-07",
-    "seen_count": 20,
+    "seen_count": 21,
     "status": "candidate",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-19"
   },
   "AMAT": {
     "stocks": [
@@ -170,11 +171,11 @@
       "裕日車 2227",
       "貿聯-KY 3665"
     ],
-    "reason": "Tesla 為電動車龍頭，連動台灣車用零組件與充電設備供應鏈",
+    "reason": "特斯拉為電動車龍頭，連動車用線束、傳動元件與零組件供應鏈。",
     "first_seen": "2026-08-12",
-    "seen_count": 50,
+    "seen_count": 51,
     "status": "candidate",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-19"
   },
   "SMCI": {
     "stocks": [
