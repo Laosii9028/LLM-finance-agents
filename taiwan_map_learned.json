@@ -34,11 +34,11 @@
       "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "台積電ADR直接對應台灣晶圓代工龍頭台積電及相關半導體生態系。",
+    "reason": "台積電ADR股價變動直接連動台股台積電現貨表現",
     "first_seen": "2026-08-05",
-    "seen_count": 86,
+    "seen_count": 87,
     "status": "candidate",
-    "last_seen": "2026-12-19"
+    "last_seen": "2026-12-22"
   },
   "MU": {
     "stocks": [
