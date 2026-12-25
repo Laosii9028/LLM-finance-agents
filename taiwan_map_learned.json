@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA股價強勢上漲，帶動台灣AI晶片代工與AI伺服器供應鏈連動走揚。",
+    "reason": "輝達為AI晶片設計龍頭，連動台積電代工與台灣AI伺服器供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 93,
+    "seen_count": 94,
     "status": "candidate",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "TSM": {
     "stocks": [
@@ -34,11 +34,11 @@
       "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "台積電ADR表現連動台股權值王台積電現貨走勢。",
+    "reason": "台積電ADR股價波動直接連動台股權值王台積電及相關封測供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 88,
+    "seen_count": 89,
     "status": "candidate",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "MU": {
     "stocks": [
@@ -50,11 +50,11 @@
       "群聯 8299",
       "華邦電 2344"
     ],
-    "reason": "Micron 為記憶體大廠，連動台灣記憶體晶片製造與模組廠",
+    "reason": "美光為記憶體大廠，其報價與市況直接牽動台股記憶體族群",
     "first_seen": "2026-08-05",
-    "seen_count": 68,
+    "seen_count": 69,
     "status": "candidate",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-25"
   },
   "AAPL": {
     "stocks": [
@@ -75,11 +75,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "Apple股價波動連動台灣iPhone組裝及光學鏡頭等相關蘋果概念股。",
+    "reason": "蘋果為消費電子巨頭，牽動台灣主要代工與光學鏡頭供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 76,
+    "seen_count": 77,
     "status": "candidate",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "ANET": {
     "stocks": [
@@ -102,11 +102,11 @@
       "緯創 3231",
       "華星光 4979"
     ],
-    "reason": "博通為網通與半導體巨頭，連動台灣高階封測及網通供應鏈。",
+    "reason": "博通為網通晶片與ASIC大廠，連動台灣網通與先進封裝供應鏈",
     "first_seen": "2026-08-07",
-    "seen_count": 22,
+    "seen_count": 23,
     "status": "candidate",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "AMD": {
     "stocks": [
@@ -172,11 +172,11 @@
       "裕隆 2201",
       "貿聯-KY 3665"
     ],
-    "reason": "Tesla股價短線動能強勁，連動台灣電動車零組件與供應鏈股價。",
+    "reason": "特斯拉為電動車標竿，連動台灣車用零組件與充電樁供應鏈",
     "first_seen": "2026-08-12",
-    "seen_count": 52,
+    "seen_count": 53,
     "status": "candidate",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
   },
   "SMCI": {
     "stocks": [
