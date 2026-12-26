@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "輝達為AI晶片設計龍頭，連動台積電代工與台灣AI伺服器供應鏈",
+    "reason": "NVIDIA為AI晶片龍頭，連動台積電代工與台廠伺服器供應鏈",
     "first_seen": "2026-08-05",
-    "seen_count": 94,
+    "seen_count": 95,
     "status": "candidate",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
   },
   "TSM": {
     "stocks": [
@@ -34,11 +34,11 @@
       "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "台積電ADR股價波動直接連動台股權值王台積電及相關封測供應鏈",
+    "reason": "台積電ADR股價表現直接連動台股台積電及相關半導體封測與設計IP",
     "first_seen": "2026-08-05",
-    "seen_count": 89,
+    "seen_count": 90,
     "status": "candidate",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
   },
   "MU": {
     "stocks": [
@@ -75,11 +75,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果為消費電子巨頭，牽動台灣主要代工與光學鏡頭供應鏈",
+    "reason": "蘋果為主要品牌廠，連動代工、光學鏡頭及晶片代工等蘋概股",
     "first_seen": "2026-08-05",
-    "seen_count": 77,
+    "seen_count": 78,
     "status": "candidate",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
   },
   "ANET": {
     "stocks": [
