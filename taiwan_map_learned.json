@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "NVIDIA為主要AI晶片設計大廠，連動台灣晶圓代工與AI伺服器供應鏈",
+    "reason": "NVIDIA 為全球 AI 晶片龍頭，牽動台積電代工與台灣 AI 伺服器供應鏈連動。",
     "first_seen": "2026-08-05",
-    "seen_count": 97,
+    "seen_count": 98,
     "status": "candidate",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "TSM": {
     "stocks": [
@@ -35,11 +35,11 @@
       "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "台積電ADR與台股現股具高度連動性",
+    "reason": "TSM ADR 直接對應台積電台灣股票之走勢。",
     "first_seen": "2026-08-05",
-    "seen_count": 92,
+    "seen_count": 93,
     "status": "candidate",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "MU": {
     "stocks": [
@@ -51,11 +51,11 @@
       "群聯 8299",
       "華邦電 2344"
     ],
-    "reason": "美光為記憶體大廠，牽動台灣記憶體族群價格與表現",
+    "reason": "Micron 為全球記憶體大廠，其股價波動直接影響台灣記憶體族群。",
     "first_seen": "2026-08-05",
-    "seen_count": 70,
+    "seen_count": 71,
     "status": "candidate",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "AAPL": {
     "stocks": [
@@ -76,11 +76,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果為消費電子龍頭，連動台灣蘋概股供應鏈",
+    "reason": "Apple 為主要消費電子品牌，牽動台灣蘋概股代工與零組件供應鏈。",
     "first_seen": "2026-08-05",
-    "seen_count": 80,
+    "seen_count": 81,
     "status": "candidate",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
   },
   "ANET": {
     "stocks": [
@@ -174,11 +174,11 @@
       "裕隆 2201",
       "貿聯-KY 3665"
     ],
-    "reason": "特斯拉為電動車標竿，牽動台灣車用零組件與電控供應鏈",
+    "reason": "Tesla 為電動車龍頭，連動台灣車用零組件與電能供應鏈。",
     "first_seen": "2026-08-12",
-    "seen_count": 54,
+    "seen_count": 55,
     "status": "candidate",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-30"
   },
   "SMCI": {
     "stocks": [
