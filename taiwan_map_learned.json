@@ -16,11 +16,11 @@
       "雙鴻 3324",
       "鴻海 2317"
     ],
-    "reason": "輝達為AI晶片設計龍頭，連動台灣晶圓代工與AI伺服器供應鏈",
+    "reason": "輝達為全球AI晶片龍頭，其晶片代工與AI伺服器供應鏈高度連動台積電、鴻海與廣達。",
     "first_seen": "2026-08-05",
-    "seen_count": 99,
+    "seen_count": 100,
     "status": "candidate",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "TSM": {
     "stocks": [
@@ -35,11 +35,11 @@
       "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "台積電ADR直接對應台灣權值股台積電",
+    "reason": "TSM為台積電美國存託憑證（ADR），直接對應台積電個股表現。",
     "first_seen": "2026-08-05",
-    "seen_count": 94,
+    "seen_count": 95,
     "status": "candidate",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "MU": {
     "stocks": [
@@ -76,11 +76,11 @@
       "鴻海 2317",
       "鴻準 2354"
     ],
-    "reason": "蘋果為消費電子巨頭，連動其組裝、鏡頭與晶片代工等主要供應鏈",
+    "reason": "蘋果為全球消費電子巨頭，其供應鏈包含晶代工、組裝及光學鏡頭等相關台廠。",
     "first_seen": "2026-08-05",
-    "seen_count": 82,
+    "seen_count": 83,
     "status": "candidate",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "ANET": {
     "stocks": [
@@ -174,11 +174,11 @@
       "裕隆 2201",
       "貿聯-KY 3665"
     ],
-    "reason": "特斯拉為電動車龍頭，牽動台灣車用零組件與電池相關供應鏈",
+    "reason": "特斯拉為電動車龍頭，其車用線束、傳動元件及電池模組供應鏈與台廠密切相關。",
     "first_seen": "2026-08-12",
-    "seen_count": 56,
+    "seen_count": 57,
     "status": "candidate",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "SMCI": {
     "stocks": [
