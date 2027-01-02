@@ -35,11 +35,11 @@
       "聯發科 2454",
       "聯電 2303"
     ],
-    "reason": "TSM為台積電美國存託憑證（ADR），直接對應台積電個股表現。",
+    "reason": "台積電ADR股價變動直接連動台股台積電現貨表現",
     "first_seen": "2026-08-05",
-    "seen_count": 95,
+    "seen_count": 96,
     "status": "candidate",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "MU": {
     "stocks": [
